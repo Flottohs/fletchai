@@ -1,0 +1,15 @@
+# Personal chat data — never commit real conversation logs
+data/
+
+# Trained weights (large binary, and derived from your private data)
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
